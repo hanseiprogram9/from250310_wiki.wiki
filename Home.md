@@ -8,3 +8,4 @@
 
 - [250317_Week2](https://github.com/hanseiprogram9/from250310_wiki/wiki/250317_Week2)
 - [250407_Week5](https://github.com/hanseiprogram9/from250310_wiki/wiki/250407_Week5)
+- [250414_Week6](https://github.com/hanseiprogram9/from250310_wiki/wiki/250414_Week6)
